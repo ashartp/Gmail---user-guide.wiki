@@ -3,11 +3,11 @@
 Welcome! This guide provides you process of composing a new mail on Gmail mobile app.
 ***
 **Table of Contents**
-1. Open Gmail App
-2. Start Composing a New Mail
-3. Enter Recipient Email Address
-4. Add a Subject
-5. Compose the Message
+1. [Open Gmail App](#open-gmail-app)
+2. [Start Composing a New Mail](#start-composing-a-new-mail)
+3. [Enter Recipient Email Address](#Enter-Recipient-Email-Address)
+4. [Add a Subject](add-a-subject)
+5. [Compose the Message](compose-the-message)
 6. Attach file
 7. Send the Mail
 ***
